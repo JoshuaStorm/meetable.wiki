@@ -6,7 +6,7 @@ I recommend using Git through the terminal/GitBash command line, but this should
 1. Pull all branches before beginning your additions `git pull` from master branch
 2. Make a new branch named after the feature you are implementing `git branch super-cool-feature`, then checkout that branch `git checkout super-cool-feature`
 3. Make additions by coding and what not.
-4. Commit your change `git add (all files you need to add`; `git commit -m "Descriptive message of additions"`. You can make as many commits as you want for each push.
+4. Commit your change `git add (all files you need to add)`; `git commit -m "Descriptive message of additions"`. You can make as many commits as you want for each push.
 5. Push your commits to your branch `git push origin super-cool-feature` note, the `super-cool-feature` is whatever you named this branch.
 6. Open up GitHub in your browser and navigate to this repo. There should be a box that says you can merge from your new branch. Click to open a `pull request`
 7. Add a description and title to your pull request and ask someone to review your code for you!
