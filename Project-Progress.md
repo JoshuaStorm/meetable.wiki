@@ -1,4 +1,4 @@
-# 3/21/17 - User accounts updates 
+# 3/21/17 - User accounts updates (Casey)
 - added an error page for any url that isn't properly routed to (helpful for checking to see if my routes are working) 
 - added a dashboard page which pulls the first name of user from Google profile to display a welcome message. Still haven't linked it so that the site automatically goes to this page after signing in.
      - one issue with the name feature is that it requires people to have put a first name in their Google profile, which not everyone has (i.e. I never personalized my Princeton account)
