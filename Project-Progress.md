@@ -1,13 +1,13 @@
 # 3/21/17 - Video call meeting  
 - Merge Casey's branch.  
 - Distribute jobs:   
-     -Casey: configure database for user accounts;  
-     -David: Gcal permissions  
-     -Shayan: calendar display  
-     -Josh: configure emails
+     - Casey: configure database for user accounts;  
+     - David: Gcal permissions  
+     - Shayan: calendar display  
+     - Josh: configure emails
 
 # 3/20/17 Casey's initial website setup
-It has a home page with Google login and user accounts (but no saving information on database yet).
+It has a home page with Google login and 'useraccounts' package (but no saving information on database yet).
 
 Key decisions to note:
 - twbs:bootstrap
