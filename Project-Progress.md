@@ -1,6 +1,13 @@
+# 3/22/17 - Video call meeting  
+- To do for rest of spring break:  
+     - Everyone: test Casey's and Shayan's pull requests  
+     - Josh: manage merge conflicts  
+     - Casey: re-organize Flow Router to have Flow Group Routes  
+     - David and Shayan: pulling and displaying Google calendar information
+
 # 3/21/17 - User accounts updates (Casey)
 - added an error page for any url that isn't properly routed to (helpful for checking to see if my routes are working) 
-- added a dashboard page which pulls the first name of user from Google profile to display a welcome message. Still haven't linked it so that the site automatically goes to this page after signing in.
+- added a dashboard page which pulls the first name of user from Google profile to display a welcome message. ~~Still haven't linked it so that the site automatically goes to this page after signing in.~~ Implemented automatic redirection on sign-in in second commit.
      - one issue with the name feature is that it requires people to have put a first name in their Google profile, which not everyone has (i.e. I never personalized my Princeton account)
 - request Cal permissions by doing away with {{> atForm}} and instead rolling out our own Google authentication with Meteor.signinWithGoogle()
 
