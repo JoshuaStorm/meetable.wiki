@@ -1,3 +1,9 @@
+# 3/21/17 - User accounts updates 
+- added an error page for any url that isn't properly routed to (helpful for checking to see if my routes are working) 
+- added a dashboard page which pulls the first name of user from Google profile to display a welcome message. Still haven't linked it so that the site automatically goes to this page after signing in.
+     - one issue with the name feature is that it requires people to have put a first name in their Google profile, which not everyone has (i.e. I never personalized my Princeton account)
+- request Cal permissions by doing away with {{> atForm}} and instead rolling out our own Google authentication with Meteor.signinWithGoogle()
+
 # 3/21/17 - Video call meeting  
 - Merge Casey's branch.  
 - Distribute jobs:   
