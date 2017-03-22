@@ -11,5 +11,5 @@ It has a home page with Google login and 'useraccounts' package (but no saving i
 
 Key decisions to note:
 - twbs:bootstrap
-- replace accounts-ui with useraccounts-bootstrap for better appearance
+- replace accounts-ui with useraccounts-bootstrap for better appearance and full login page instead of just the dropdown
 - Flow Router with BlazeLayout (we have an App_body template which contains a "main" section, which renders different templates, i.e. login-page, based on the url routing)
