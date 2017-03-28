@@ -1,3 +1,9 @@
+# 3/27/17
+- All PRs merged.
+- TODO at next meeting:
+     - Plot out the next 2-3 PR goals for each of us so we can all work on our own time.
+     - Hopefully have time to code!
+
 # 3/22/17 - Video call meeting  
 - To do for rest of spring break:  
      - Everyone: test Casey's and Shayan's pull requests  
