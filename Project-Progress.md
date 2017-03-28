@@ -11,6 +11,11 @@
      - Casey: re-organize Flow Router to have Flow Group Routes  
      - David and Shayan: pulling and displaying Google calendar information
 
+# 3/21/17 - Email SMTP Setup (Josh)
+- Decided to use MailGun due to convenience of Sandbox URL and fairly competitive free package.
+- Added a convenient email client-side hook to server-side email delivery (asynchronous)
+- Still haven’t set up custom domain since we don’t have one. I tried using mine but for some reason it won’t verify my DNS info… Might be an issue we have to tackle later.
+- Currently can only test by emailing me (jsbecker AT princeton)
 # 3/21/17 - User accounts updates (Casey)
 - added an error page for any url that isn't properly routed to (helpful for checking to see if my routes are working) 
 - added a dashboard page which pulls the first name of user from Google profile to display a welcome message. ~~Still haven't linked it so that the site automatically goes to this page after signing in.~~ Implemented automatic redirection on sign-in in second commit.
