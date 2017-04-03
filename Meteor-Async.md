@@ -1,8 +1,9 @@
 My current understanding of async and Meteor (I will put something like this in the wiki, just getting my thoughts down):
 
-Async is treated differently on server and client side
+## Async is treated differently on server and client side
 
-*Server side:*
+### Server side:
+
 Recall that our server side is effectively just Node.js
 Node.js has messy callbacks that are subjectively kinda bad
 Meteor resolves this by wrapping async functions such that they work as if they’re synchronous via FIBERS
@@ -15,7 +16,7 @@ So, if you’re defining a server side `Meteor.methods()` *it should not have an
 https://docs.meteor.com/api/core.html#Meteor-wrapAsync
 
 
-*Client Side:*
+### Client Side:
 
 Okay so now my Meteor.method is returning values, but it doesn’t seem to on the client side!??!
 That’s because client side meteor still uses callbacks. You need to pass a `function(error, result)` as the last parameter to a `Meteor.call()`and whatever that call “returns” will come through via `result`. This is necessary because the server calls are inherently asynchronous
