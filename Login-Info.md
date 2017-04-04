@@ -1,5 +1,9 @@
 Info to log into our group accounts.
 
+## SendGrid Login (What we're actually using)
+- email: jsbecker@princeton.edu
+- password: M3etable!
+
 ## Mailchimp Login
 - username: davidmelvin
 - email: dmelvin@princeton.edu
