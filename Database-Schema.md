@@ -1,7 +1,6 @@
 Our planned schema for our database collections.
 
 # Users
-# Users
 - Email _(String)_
 - Preferred Busy Times _(Array)_
   - Start time _(Float)_
