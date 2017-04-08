@@ -9,7 +9,7 @@ Our planned schema for our database collections.
   - End time _(Float)_
   Stored in unix time
   - Timezone _(Int)_
-- Calendars _(Array)_
+- Calendars _(Array)_ This is the list of calendars that the user wants considered. I.E. "Princeton Powerlifting" "Princeton Ballet." Need this info to recreate calendar for Jimmy when Cindy logs in.
   - CalendarID _(String)_
   - Timezone _(Int)_
 
