@@ -12,8 +12,8 @@ Our planned schema for our database collections.
 - Calendars _(Array)_ 
 
 This is the list of calendars that the user wants considered. I.E. "Princeton Powerlifting" "Princeton Ballet." Need this info to recreate calendar for Jimmy when Cindy logs in.
-  - CalendarID _(String)_
-  - Timezone _(Int)_
+    - CalendarID _(String)_
+    - Timezone _(Int)_
 
 # Events
 - participants - array
