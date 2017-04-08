@@ -15,7 +15,8 @@ Our planned schema for our database collections.
 
 <sup>1</sup>This is the list of calendars that the user wants considered. I.E. "Princeton Powerlifting" "Princeton Ballet." Need this info to recreate calendar for Jimmy when Cindy logs in.
 
-# Events
+# Meetings
+- duration (_float_) - in seconds to interface well with UNIX time
 - participants - array
   - name - string
   - email - string
