@@ -1,6 +1,18 @@
 Our planned schema for our database collections.
 
 # Users
+# Users
+- Email _(String)_
+- Preferred Busy Times _(Array)_
+  - Start time _(Float)_
+  Stored in unix time
+  - End time _(Float)_
+  Stored in unix time
+  - Timezone _(Int)_
+- Calendars _(Array)_
+  - CalendarID _(String)_
+  - Timezone _(Int)_
+
 # Events
 - participants - array
   - name - string
