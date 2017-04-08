@@ -16,6 +16,8 @@ Our planned schema for our database collections.
 
 # Meetings
 - duration (_float_) - in seconds to interface well with UNIX time
+- windowStartDate (_float_) - UNIX time for possible dates for this meeting
+- windowEndDate (_float_) - UNIX time for possible dates for this meeting
 - participants - array
   - name - string
   - email - string
