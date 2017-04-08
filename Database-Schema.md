@@ -8,6 +8,7 @@ Our planned schema for our database collections.
   - ID - string
   - accepted - boolean
     - true iff user has accepted email invite and uploaded calendar
+    - true for meeting creator
   - selector - boolean
     - true iff this participant is the one who selects the best meeting time
 - availableTimes - array - filtered down as new people add their calendars
