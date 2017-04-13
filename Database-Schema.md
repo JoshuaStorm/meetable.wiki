@@ -2,6 +2,8 @@ Our planned schema for our database collections.
 
 # Users
 - Email _(String)_
+- Access Token
+- Refresh Token
 - Timezone (_Int_) - recalculated from where?
 - Calendar Busy Times (_Array_)
   - Start time (_Float_)
