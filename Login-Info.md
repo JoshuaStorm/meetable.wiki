@@ -1,5 +1,9 @@
 Info to log into our group accounts.
 
+## Heroku Login
+- email: jsbecker@princeton.edu
+- password: M3etable!
+
 ## SendGrid Login (What we're actually using)
 - email: jsbecker@princeton.edu
 - password: M3etable!
