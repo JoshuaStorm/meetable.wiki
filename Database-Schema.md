@@ -25,9 +25,10 @@ Our planned schema for our database collections.
 
 # Meetings
 - ID - generated when you insert into Mongo
+- title (_string_) - Purpose of meeting
 - duration (_float_) - in seconds to interface well with UNIX time
-- windowStartDate (_float_) - JS Date object
-- windowEndDate (_float_) - JS Date object
+- windowStartDate (_Date_)
+- windowEndDate (_Date_)
 - participants - array
   - ID - string
   - accepted - boolean
