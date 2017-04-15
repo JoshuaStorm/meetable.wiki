@@ -29,7 +29,7 @@ Our planned schema for our database collections.
 - duration (_float_) - in seconds to interface well with UNIX time
 - windowStartDate (_Date_)
 - windowEndDate (_Date_)
-- isFinalized (_Boolean_) - False until the selector has chosen a final time for the meeting to take place
+- isFinalized (_Boolean_) - False until the selector has chosen a final time for the meeting to take place (and every other detail is "final"
 - participants - array
   - ID - string
   - accepted - boolean
