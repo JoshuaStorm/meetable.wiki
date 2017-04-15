@@ -30,6 +30,7 @@ Our planned schema for our database collections.
 - windowStartDate (_Date_)
 - windowEndDate (_Date_)
 - isFinalized (_Boolean_) - False until the selector has chosen a final time for the meeting to take place (and every other detail is "final"
+- readyToFinalize (_Boolean_) - True when enough people have accepted the invite (100% acceptance for now), so the selector needs to pick the final time now
 - participants - array
   - ID - string (null if they aren't a user?)
   - email - string
