@@ -31,7 +31,8 @@ Our planned schema for our database collections.
 - windowEndDate (_Date_)
 - isFinalized (_Boolean_) - False until the selector has chosen a final time for the meeting to take place (and every other detail is "final"
 - participants - array
-  - ID - string
+  - ID - string (null if they aren't a user?)
+  - email - string
   - accepted - boolean
     - true iff user has accepted email invite and uploaded calendar
     - true for meeting creator
