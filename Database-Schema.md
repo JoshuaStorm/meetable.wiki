@@ -16,10 +16,9 @@ Our planned schema for our database collections.
 - Calendars<sup>1</sup> _(Array)_ 
   - CalendarID _(String)_
   - Timezone _(Int)_
-- scheduledMeetings - arra of Meeting ID strings from Mongo
-- invitedMeetings - array of Meeting ID strings from Mongo
-
-- Invitations
+- meetingInvitesSent - array of Meeting ID strings from Mongo
+- meetingInvitesReceived - array of Meeting ID strings from Mongo
+- finalizedMeetings (_Array_) - Meeting ID strings from Mongo
 
 <sup>1</sup>This is the list of calendars that the user wants considered. I.E. "Princeton Powerlifting" "Princeton Ballet." Need this info to recreate calendar for Jimmy when Cindy logs in.
 
