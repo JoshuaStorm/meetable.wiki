@@ -43,5 +43,8 @@ Our planned schema for our database collections.
 - availableTimes - array - filtered down as new people add their calendars
   - startTime - float -  JS Date object
   - endTime - float -  JS Date object
+- durationLongAvailableTimes - array - list of possible meeting times that are the correct duration
+  - startTime - float -  JS Date object
+  - endTime - float -  JS Date object
 - selectedStartTime - float -  JS Date object
 - comment - associate this to a comment object
