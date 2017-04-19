@@ -46,5 +46,7 @@ Our planned schema for our database collections.
 - durationLongAvailableTimes - array - list of possible meeting times that are the correct duration
   - startTime - float -  JS Date object
   - endTime - float -  JS Date object
-- selectedStartTime - float -  JS Date object
+- selectedStartTime - final meeting time that was chosen
+  - startTime (_JS Date object_)
+  - endTime (_JS Date object_)
 - comment - associate this to a comment object
