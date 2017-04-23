@@ -1,6 +1,6 @@
 Our planned schema for our database collections.
 
-# Users
+# User.profile
 - Email _(String)_
 - Access Token
 - Refresh Token
