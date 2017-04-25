@@ -23,6 +23,10 @@ Our planned schema for our database collections.
 
 <sup>1</sup>This is the list of calendars that the user wants considered. I.E. "Princeton Powerlifting" "Princeton Ballet." Need this info to recreate calendar for Jimmy when Cindy logs in.
 
+# Temp
+- Email (String, regex check)
+- meetingInvitesReceived - array of Meeting ID strings from Mongo
+
 # Meetings
 - ID - generated when you insert into Mongo
 - title (_string_) - Purpose of meeting
