@@ -1,0 +1,5 @@
+Instructions we used to set this up: https://medium.com/@leonardykris/how-to-run-a-meteor-js-application-on-heroku-in-10-steps-7aceb12de234
+
+METEOR_SETTINGS: 
+MONGO_URL:       mongodb://josh:M3etable!@ds159330.mlab.com:59330/meetable-db
+ROOT_URL:        https://meetable-us.herokuapp.com/ - if you use "http", it may not work in some browsers
