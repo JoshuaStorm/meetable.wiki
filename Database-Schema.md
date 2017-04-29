@@ -35,6 +35,7 @@ Our planned schema for our database collections.
 - windowEndDate (_Date_)
 - isFinalized (_Boolean_) - False until the selector has chosen a final time for the meeting to take place (and every other detail is "final"
 - readyToFinalize (_Boolean_) - True when enough people have accepted the invite (100% acceptance for now), so the selector needs to pick the final time now
+- addedToGCal (_Boolean_) - True when a user has hit to push the event to GCal
 - participants - array
   - ID - string (null if they aren't a user?)
   - email - string
