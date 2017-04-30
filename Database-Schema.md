@@ -19,7 +19,7 @@ Our planned schema for our database collections.
 - meetingInvitesSent - array of Meeting ID strings from Mongo
 - meetingInvitesReceived - array of Meeting ID strings from Mongo
 - finalizedMeetings (_Array_) - Meeting ID strings from Mongo
-- calendar (_Dictionary_) - fields are calendarIds, keys are {title, selected}
+- calendars (_Dictionary_) - fields are calendarIds, keys are selected
 
 <sup>1</sup>This is the list of calendars that the user wants considered. I.E. "Princeton Powerlifting" "Princeton Ballet." Need this info to recreate calendar for Jimmy when Cindy logs in.
 
