@@ -14,7 +14,8 @@ Our planned schema for our database collections.
   - End time _(Float)_
   Stored in unix time
 - Calendars<sup>1</sup> _(Array)_ 
-  - CalendarID _(String)_
+  - id _(String)_
+  - title _(String)_
 - meetingInvitesSent - array of Meeting ID strings from Mongo
 - meetingInvitesReceived - array of Meeting ID strings from Mongo
 - finalizedMeetings (_Array_) - Meeting ID strings from Mongo
