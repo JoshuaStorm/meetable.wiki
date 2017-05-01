@@ -13,7 +13,7 @@ Our planned schema for our database collections.
   Stored in unix time
   - End time _(Float)_
   Stored in unix time
-- Calendars<sup>1</sup> _(Array)_ 
+- Calendars<sup>1</sup> _(Dictionary {id: {title: (String), considered (bool)})_ 
   - id _(String)_
   - title _(String)_
   - considered _(Boolean)_ - Whether or not this calendar should be considered busy or not
