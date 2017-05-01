@@ -16,6 +16,7 @@ Our planned schema for our database collections.
 - Calendars<sup>1</sup> _(Array)_ 
   - id _(String)_
   - title _(String)_
+  - considered _(Boolean)_ - Whether or not this calendar should be considered busy or not
 - meetingInvitesSent - array of Meeting ID strings from Mongo
 - meetingInvitesReceived - array of Meeting ID strings from Mongo
 - finalizedMeetings (_Array_) - Meeting ID strings from Mongo
