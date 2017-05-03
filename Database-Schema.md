@@ -8,6 +8,9 @@ Our planned schema for our database collections.
 - Calendar Busy Times (_Array_)
   - Start time (_Float_)
   - End time (_Float_)
+- Calendar Available Times _(Array)_
+  - Start time (_Float_)
+  - End time (_Float_)
 - Additional Busy Times _(Array)_ - **deferred discussion**
   - Start time _(Float)_
   Stored in unix time
