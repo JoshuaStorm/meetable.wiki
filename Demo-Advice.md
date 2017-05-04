@@ -1,2 +1,9 @@
 - Decide what topics to cover, in what order and who will do what
 - Practice in real room Friend 006 on projector, sound levels, where people will stand, etc.
+- Can be a combo of a tech demo and a pitch
+- Don't bury the lede - say the most important stuff ASAP
+- Stand/move with purpose
+  - When you move, the audience looks at you
+  - when you stop, the audience looks at the screen
+  - don't fidget around when another person is talking
+- avoid typing and a lot of mouse clicks
