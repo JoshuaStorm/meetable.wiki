@@ -7,3 +7,5 @@
   - when you stop, the audience looks at the screen
   - don't fidget around when another person is talking
 - avoid typing and a lot of mouse clicks
+- don't switch devices - use two accounts in incognito
+- make a video of the demo in case everything breaks
