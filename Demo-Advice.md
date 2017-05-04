@@ -16,3 +16,4 @@
   - what did you learn?
   - what would you add if you had two more weeks?
   - what was the hardest/easiest part?
+  - how many people use your project? what did you learn from that?
