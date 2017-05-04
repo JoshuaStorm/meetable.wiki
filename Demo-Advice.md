@@ -1,0 +1,2 @@
+- Decide what topics to cover, in what order and who will do what
+- Practice in real room Friend 006 on projector, sound levels, where people will stand, etc.
