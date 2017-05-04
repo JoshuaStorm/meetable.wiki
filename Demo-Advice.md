@@ -9,3 +9,4 @@
 - avoid typing and a lot of mouse clicks
 - don't switch devices - use two accounts in incognito
 - make a video of the demo in case everything breaks
+- turn off notifications in background
