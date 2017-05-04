@@ -16,6 +16,9 @@ Our planned schema for our database collections.
   Stored in unix time
   - End time _(Float)_
   Stored in unix time
+- meetRange _(Object)_ - Indicates the earliest and latest a user wants to meet
+  - earliest _(TimeString?)_ - defaults 9am
+  - latest _(TimeString?)_ - Defaults 10pm
 - Calendars<sup>1</sup> _(Dictionary {id: {title: (String), considered (bool)})_ 
   - id _(String)_
   - title _(String)_
