@@ -11,3 +11,8 @@
 - make a video of the demo in case everything breaks
 - turn off notifications in background
 - we will demo, talk about how we made the project, and Q+A, all in 20 minutes
+- potential questions to answer:
+  - if you could go back in time, what would we do differently (technical decisions, otherwise)?
+  - what did you learn?
+  - what would you add if you had two more weeks?
+  - what was the hardest/easiest part?
