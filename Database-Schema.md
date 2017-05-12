@@ -11,7 +11,7 @@ Our planned schema for our database collections.
 - Calendar Available Times _(Array)_
   - Start time (_Float_)
   - End time (_Float_)
-- Additional Busy Times _(Array)_ - **deferred discussion**
+- Additional Busy Times _(Array)_
   - Start time _(Float)_
   Stored in unix time
   - End time _(Float)_
