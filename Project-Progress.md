@@ -1,3 +1,5 @@
+# DEPRECATED [See the our dev page now](http://becker.codes/meetable/)
+
 # 3/27/17
 - All PRs merged.
 - TODO at next meeting:
