@@ -1,6 +1,7 @@
 Our planned schema for our database collections.
 
 # User.profile
+Client-side can only access the specific `user.profile` of a logged in user.
 - Email _(String)_
 - Access Token
 - Refresh Token
@@ -30,10 +31,12 @@ Our planned schema for our database collections.
 <sup>1</sup>This is the list of calendars that the user wants considered. I.E. "Princeton Powerlifting" "Princeton Ballet." Need this info to recreate calendar for Jimmy when Cindy logs in.
 
 # Temp
+Client-side cannot access.
 - Email (String, regex check)
 - meetingInvitesReceived - array of Meeting ID strings from Mongo
 
 # Meetings
+Client-side can only access Meetings in which the current logged in user is a participant of.
 - ID - generated when you insert into Mongo
 - title (_string_) - Purpose of meeting
 - duration (_float_) - in seconds to interface well with UNIX time
