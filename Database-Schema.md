@@ -1,4 +1,4 @@
-Our planned schema for our database collections.
+The current database schema.
 
 # User.profile
 Client-side can only access the specific `user.profile` of a logged in user.
